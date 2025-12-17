@@ -17,8 +17,8 @@ data_engineer = {
     location: "Singapore 🇸🇬",
     code: ["Python", "PySpark", "SQL", "C++"],
     focus: {
-        current_work: "Robotics integration & quantitative trading formulas",
-        learning: ["AI", "Quantitative stock trading"],
+        current_work: "Service Integration", "Business Incident Analysis",
+        learning: ["AI", "Robotics", "Quantitative stock trading"],
         expertise: ["Business optimization", "Data collection", "Integration solutions"]
     },
     philosophy: "Automate daily tasks to free time for creativity",

@@ -105,6 +105,8 @@ data_engineer = {
 
 *Coming soon! Working on exciting projects in AI, robotics integration, and quantitative trading. Stay tuned!* 🚀
 
+- **[Judgement-as-an-llm](https://github.com/darrenCWJ/ragas-evaluator)**: Self hosted judge to help you plan and find improvement to your model response
+
 ## 🎯 Current Focus Areas
 
 - 🤖 **Robotics Integration**: Building seamless integrations between robotic systems
